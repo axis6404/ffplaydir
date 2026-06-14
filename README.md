@@ -45,6 +45,9 @@ make uninstall
 - **`b`** : 前の動画へ
 - **`q`** / **`Esc`** / **閉じるボタン** : 終了
 
+#### 🤝 謝辞
+- **Google Gemini**: このプロジェクトは、AIアシスタントとしてGoogle Geminiの協力を得て開発されました。
+
 ---
 
 ## 🇺🇸 English Description
@@ -85,3 +88,6 @@ Controls during playback:
 - **`n`** : Next video
 - **`b`** : Previous video
 - **`q`** / **`Esc`** / **Close Button** : Exit
+
+#### 🤝 Acknowledgments
+- **Google Gemini**: Developed with the assistance of Google Gemini AI.
