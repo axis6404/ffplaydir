@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+MimeType=video/mp4;video/x-matroska;video/x-msvideo;video/webm;video/quicktime;
+Actions=ffplayDirKde;
+X-KDE-Priority=TopLevel
+
+[Desktop Action ffplayDirKde]
+Name=ffplay Continuous Playback
+Name[ja]=ffplay連続再生
+Icon=media-playlist-play
+Exec=ffplaydir %f

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Action
+Name=ffplay Continuous Playback
+Name[ja]=ffplay連続再生
+Icon=media-playlist-play
+Profiles=ffplaydir_unique_profile;
+
+[X-Action-Profile ffplaydir_unique_profile]
+MimeTypes=video/*;inode/directory;
+Exec=ffplaydir %f
