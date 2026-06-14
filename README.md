@@ -45,6 +45,11 @@ make uninstall
 - **`b`** : 前の動画へ
 - **`q`** / **`Esc`** / **閉じるボタン** : 終了
 
+### 📌 詳細機能・特徴
+- **フォルダ・単体ファイル両対応**: 動画やフォルダを右クリックし、コンテキストメニューから「ffplay連続再生」を選択すると再生が始まります。リストの途中の動画を選んだ場合は、その位置から連続再生が開始されます。
+- **シームレスな位置引き継ぎ**: 次の動画に切り替わる瞬間に、ウィンドウの表示位置（座標）とサイズがそのまま引き継がれます。
+- **対応環境**: X11環境下の pcmanfm-qt または KDE6 (Dolphin/Krusaderなど) で動作します。**※Wayland環境では動作しません。**
+
 #### 🤝 謝辞
 - **Google Gemini**: このプロジェクトは、AIアシスタントとしてGoogle Geminiの協力を得て開発されました。
 
@@ -88,6 +93,11 @@ Controls during playback:
 - **`n`** : Next video
 - **`b`** : Previous video
 - **`q`** / **`Esc`** / **Close Button** : Exit
+
+### 📌 Features
+- **File & Folder Support**: Right-click a video or folder and select "ffplay連続再生" from the context menu to start playback. Choosing a specific file in the middle of a list starts the playlist from that file.
+- **Window State Retention**: Perfectly preserves window coordinates and dimensions across file transitions.
+- **Environment**: Works on X11 with pcmanfm-qt or KDE6 (Dolphin, Krusader, etc.). ***Note: Does not work on Wayland.***
 
 #### 🤝 Acknowledgments
 - **Google Gemini**: Developed with the assistance of Google Gemini AI.
